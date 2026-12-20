@@ -17,7 +17,7 @@ public class RasterImage implements IShape {
         X0 = X;  Y0 = Y;
         Width  = img.getWidth(null);
         Height = img.getHeight(null);
-    };
+    }
 
     @Override
     public void draw(Graphics graphics, boolean selected) {
